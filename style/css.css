@@ -1,0 +1,66 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #10131c;
+    color: #ffffff;
+    padding: 24px;
+}
+
+/* HEADER */
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #7c9cff;
+}
+
+header p {
+    color: #a0a6b8;
+    margin-top: 8px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.card {
+    background-color: #1c2231;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #30394d;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #7c9cff;
+}
+
+.card p {
+    color: #a0a6b8;
+}
